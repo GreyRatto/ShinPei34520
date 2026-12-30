@@ -1,1 +1,4 @@
-# ShinPei34520
+# Ziqiang Wang
+
+- Affiliation: Xiamen University
+- Email: shinpei@stu.xmu.edu.cn
